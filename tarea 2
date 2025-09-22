@@ -1,0 +1,464 @@
+
+// ==================== BLOQUE 1 ====================
+
+// Ejercicio 1
+function funcionB1_1(palabraB1_1) {
+  return `La palabra tiene ${palabraB1_1.length} letras.`;
+}
+let palabraEntradaB1_1 = "Manzana";
+let resultadoB1_1 = funcionB1_1(palabraEntradaB1_1);
+console.log("Entrada:", palabraEntradaB1_1);
+console.log("Salida:", resultadoB1_1);
+
+// Ejercicio 2
+function funcionB1_2(textoB1_2, letraB1_2) {
+  let contadorB1_2 = 0;
+  for (let i = 0; i < textoB1_2.length; i++) {
+    if (textoB1_2[i].toLowerCase() === letraB1_2.toLowerCase()) contadorB1_2++;
+  }
+  return `La letra '${letraB1_2}' aparece ${contadorB1_2} veces.`;
+}
+let textoEntradaB1_2 = "Me encanta el café";
+let letraBuscadaB1_2 = "e";
+let resultadoB1_2 = funcionB1_2(textoEntradaB1_2, letraBuscadaB1_2);
+console.log(resultadoB1_2);
+
+// Ejercicio 3
+function funcionB1_3(textoB1_3) {
+  let invertidoB1_3 = "";
+  for (let i = textoB1_3.length - 1; i >= 0; i--) invertidoB1_3 += textoB1_3[i];
+  return invertidoB1_3;
+}
+let textoEntradaB1_3 = "Quito";
+let resultadoB1_3 = funcionB1_3(textoEntradaB1_3);
+console.log("Entrada:", textoEntradaB1_3);
+console.log("Salida:", resultadoB1_3);
+
+// Ejercicio 4
+function funcionB1_4(cadena1B1_4, cadena2B1_4) {
+  if (cadena1B1_4.length > cadena2B1_4.length) {
+    return `El apellido '${cadena1B1_4}' tiene más letras.`;
+  } else if (cadena2B1_4.length > cadena1B1_4.length) {
+    return `El apellido '${cadena2B1_4}' tiene más letras.`;
+  } else {
+    return `Los apellidos '${cadena1B1_4}' y '${cadena2B1_4}' tienen la misma cantidad de letras.`;
+  }
+}
+let apellidoB1_4A = "Garcia";
+let apellidoB1_4B = "Perez";
+let resultadoB1_4 = funcionB1_4(apellidoB1_4A, apellidoB1_4B);
+console.log(resultadoB1_4);
+
+// Ejercicio 5
+function funcionB1_5(nombreB1_5) {
+  let inicialesB1_5 = "";
+  if (nombreB1_5.length > 0) inicialesB1_5 += nombreB1_5[0] + ".";
+  for (let i = 0; i < nombreB1_5.length; i++) {
+    if (nombreB1_5[i] === " " && i + 1 < nombreB1_5.length && nombreB1_5[i + 1] !== " ") {
+      inicialesB1_5 += nombreB1_5[i + 1] + ".";
+    }
+  }
+  return inicialesB1_5;
+}
+let nombreCompletoB1_5 = "Ana Maria Torres";
+let resultadoB1_5 = funcionB1_5(nombreCompletoB1_5);
+console.log("Entrada:", nombreCompletoB1_5);
+console.log("Salida:", resultadoB1_5);
+
+// Ejercicio 6
+function funcionB1_6(textoB1_6, originalB1_6, nuevoB1_6) {
+  let nuevoTextoB1_6 = "";
+  for (let i = 0; i < textoB1_6.length; i++) {
+    nuevoTextoB1_6 += (textoB1_6[i] === originalB1_6) ? nuevoB1_6 : textoB1_6[i];
+  }
+  return nuevoTextoB1_6;
+}
+let palabraOriginalB1_6 = "Programador";
+let resultadoB1_6 = funcionB1_6(palabraOriginalB1_6, "o", "#");
+console.log("Entrada:", palabraOriginalB1_6);
+console.log("Salida:", resultadoB1_6);
+
+// Ejercicio 7
+function funcionB1_7(palabraB1_7) {
+  let invertidaB1_7 = "";
+  for (let i = palabraB1_7.length - 1; i >= 0; i--) invertidaB1_7 += palabraB1_7[i];
+  return (palabraB1_7 === invertidaB1_7)
+    ? `La palabra '${palabraB1_7}' es un palíndromo.`
+    : `La palabra '${palabraB1_7}' no es un palíndromo.`;
+}
+let palabraEntradaB1_7 = "radar";
+let resultadoB1_7 = funcionB1_7(palabraEntradaB1_7);
+console.log(resultadoB1_7);
+
+// Ejercicio 8
+function funcionB1_8(frase1B1_8, frase2B1_8) {
+  if (frase1B1_8.length > frase2B1_8.length) {
+    return `La frase '${frase1B1_8}' tiene más caracteres.`;
+  } else if (frase2B1_8.length > frase1B1_8.length) {
+    return `La frase '${frase2B1_8}' tiene más caracteres.`;
+  } else {
+    return `Las frases '${frase1B1_8}' y '${frase2B1_8}' tienen la misma cantidad de caracteres.`;
+  }
+}
+let fraseB1_8A = "Me gusta el fútbol";
+let fraseB1_8B = "Prefiero el baloncesto";
+let resultadoB1_8 = funcionB1_8(fraseB1_8A, fraseB1_8B);
+console.log(resultadoB1_8);
+
+// Ejercicio 9
+function funcionB1_9(textoB1_9, caracterB1_9) {
+  let contadorB1_9 = 0;
+  for (let i = 0; i < textoB1_9.length; i++) {
+    if (textoB1_9[i] === caracterB1_9) contadorB1_9++;
+  }
+  return `La letra '${caracterB1_9}' aparece ${contadorB1_9} veces.`;
+}
+let textoEntradaB1_9 = "Examen de programación";
+let caracterBuscadoB1_9 = "m";
+let resultadoB1_9 = funcionB1_9(textoEntradaB1_9, caracterBuscadoB1_9);
+console.log(resultadoB1_9);
+
+// Ejercicio 10
+function funcionB1_10(oracionB1_10) {
+  let palabrasB1_10 = [];
+  let palabraTempB1_10 = "";
+  for (let i = 0; i < oracionB1_10.length; i++) {
+    if (oracionB1_10[i] !== " ") {
+      palabraTempB1_10 += oracionB1_10[i];
+    } else if (palabraTempB1_10.length > 0) {
+      palabrasB1_10.push(palabraTempB1_10);
+      palabraTempB1_10 = "";
+    }
+  }
+  if (palabraTempB1_10.length > 0) palabrasB1_10.push(palabraTempB1_10);
+  return palabrasB1_10;
+}
+let oracionEntradaB1_10 = "Me gusta aprender programación";
+let resultadoB1_10 = funcionB1_10(oracionEntradaB1_10);
+for (let i = 0; i < resultadoB1_10.length; i++) console.log(resultadoB1_10[i]);
+
+// ==================== BLOQUE 2 ====================
+
+// Ejercicio 11
+function funcionB2_11(palabrasB2_11) {
+  let resultadosB2_11 = [];
+  for (let i = 0; i < palabrasB2_11.length; i++) {
+    resultadosB2_11.push(`${palabrasB2_11[i]} tiene ${palabrasB2_11[i].length} letras.`);
+  }
+  return resultadosB2_11;
+}
+const palabrasB2_11 = ["Manzana", "Pera", "Sandía"];
+console.log(funcionB2_11(palabrasB2_11));
+
+// Ejercicio 12
+function funcionB2_12(frasesB2_12, letraB2_12) {
+  let resultadosB2_12 = [];
+  for (let i = 0; i < frasesB2_12.length; i++) {
+    const frase = frasesB2_12[i];
+    const cantidad = frase.split('').filter(c => c.toLowerCase() === letraB2_12.toLowerCase()).length;
+    resultadosB2_12.push(`En la ${i === 0 ? 'primera' : i === 1 ? 'segunda' : `${i + 1}ª`} frase, la '${letraB2_12}' aparece ${cantidad} veces.`);
+  }
+  return resultadosB2_12;
+}
+const frasesB2_12 = ["Me encanta el café", "Estudio programación"];
+console.log(funcionB2_12(frasesB2_12, 'e'));
+
+// Ejercicio 13
+function funcionB2_13(textosB2_13) {
+  let resultadosB2_13 = [];
+  for (let i = 0; i < textosB2_13.length; i++) {
+    const invertido = textosB2_13[i].split('').reverse().join('');
+    resultadosB2_13.push(`Texto ${i + 1}: ${invertido}`);
+  }
+  return resultadosB2_13;
+}
+const textosB2_13 = ["Manzana", "Pera", "Sandía"];
+console.log(funcionB2_13(textosB2_13));
+
+// Ejercicio 14
+function funcionB2_14(paresB2_14) {
+  let resultadosB2_14 = [];
+  for (let i = 0; i < paresB2_14.length; i++) {
+    const [palabra1, palabra2] = paresB2_14[i];
+    if (palabra1.length > palabra2.length) {
+      resultadosB2_14.push(`${palabra1} tiene más letras que ${palabra2}.`);
+    } else if (palabra2.length > palabra1.length) {
+      resultadosB2_14.push(`${palabra2} tiene más letras que ${palabra1}.`);
+    } else {
+      resultadosB2_14.push(`${palabra1} y ${palabra2} tienen la misma cantidad de letras.`);
+    }
+  }
+  return resultadosB2_14;
+}
+const paresB2_14 = [["García","Pérez"], ["Lopez","Ramirez"]];
+console.log(funcionB2_14(paresB2_14));
+
+// Ejercicio 15
+function funcionB2_15(nombresB2_15) {
+  let resultadosB2_15 = [];
+  for (let i = 0; i < nombresB2_15.length; i++) {
+    const partes = nombresB2_15[i].split(' ').filter(Boolean);
+    const iniciales = partes.map(p => p[0].toUpperCase()).join('.') + '.';
+    resultadosB2_15.push(`${nombresB2_15[i]} → ${iniciales}`);
+  }
+  return resultadosB2_15;
+}
+const nombresB2_15 = ["Ana María Torres", "Juan Carlos Pérez"];
+console.log(funcionB2_15(nombresB2_15));
+
+// Ejercicio 16
+function funcionB2_16(textosB2_16, originalB2_16, nuevoB2_16) {
+  let resultadosB2_16 = [];
+  for (let i = 0; i < textosB2_16.length; i++) {
+    resultadosB2_16.push(textosB2_16[i].replaceAll(originalB2_16, nuevoB2_16));
+  }
+  return resultadosB2_16;
+}
+const textosB2_16 = ["Programador", "Motor"];
+console.log(funcionB2_16(textosB2_16, 'o', '#'));
+
+// Ejercicio 17
+function funcionB2_17(palabrasB2_17) {
+  let resultadosB2_17 = [];
+  for (let i = 0; i < palabrasB2_17.length; i++) {
+    const invertida = palabrasB2_17[i].split('').reverse().join('');
+    if (palabrasB2_17[i] === invertida) {
+      resultadosB2_17.push(`${palabrasB2_17[i]} → es palíndromo`);
+    } else {
+      resultadosB2_17.push(`${palabrasB2_17[i]} → no es palíndromo`);
+    }
+  }
+  return resultadosB2_17;
+}
+const palabrasB2_17 = ["reconocer", "salas", "perro"];
+console.log(funcionB2_17(palabrasB2_17));
+
+// Ejercicio 18
+function funcionB2_18(paresB2_18) {
+  let resultadosB2_18 = [];
+  for (let i = 0; i < paresB2_18.length; i++) {
+    const [frase1, frase2] = paresB2_18[i];
+    if (frase1.length > frase2.length) {
+      resultadosB2_18.push(`${frase1} → más caracteres`);
+    } else if (frase2.length > frase1.length) {
+      resultadosB2_18.push(`${frase2} → más caracteres`);
+    } else {
+      resultadosB2_18.push(`${frase1} y ${frase2} → misma cantidad de caracteres`);
+    }
+  }
+  return resultadosB2_18;
+}
+const paresFrasesB2_18 = [
+  ["La tecnología avanza rápido", "Siempre estudio en las noches"],
+  ["Sol", "Universo"]
+];
+console.log(funcionB2_18(paresFrasesB2_18));
+
+// Ejercicio 19
+function funcionB2_19(paresB2_19) {
+  let resultadosB2_19 = [];
+  for (let i = 0; i < paresB2_19.length; i++) {
+    const [texto, caracter] = paresB2_19[i];
+    const cantidad = texto.split('').filter(c => c === caracter).length;
+    const orden = i === 0 ? 'primero' : i === 1 ? 'segundo' : `${i + 1}º`;
+    resultadosB2_19.push(`En el ${orden}, "${caracter}" aparece ${cantidad} veces.`);
+  }
+  return resultadosB2_19;
+}
+const paresCaracteresB2_19 = [
+  ["La lluvia es hermosa", "a"],
+  ["Siempre aprendo algo nuevo", "e"]
+];
+console.log(funcionB2_19(paresCaracteresB2_19));
+
+// Ejercicio 20
+function funcionB2_20(oracionesB2_20) {
+  let resultadosB2_20 = [];
+  for (let i = 0; i < oracionesB2_20.length; i++) {
+    const palabras = oracionesB2_20[i].split(' ').join(', ');
+    resultadosB2_20.push(`Oración ${i + 1}: ${palabras}`);
+  }
+  return resultadosB2_20;
+}
+const oracionesB2_20 = [
+  "El conocimiento es poder",
+  "Aprender nunca termina"
+];
+console.log(funcionB2_20(oracionesB2_20));
+
+// ==================== BLOQUE 3 ====================
+
+// Ejercicio 21
+let numerosB3_21 = [5, 7, 9, 3, 6];
+let sumaB3_21 = 0;
+for (let i = 0; i < numerosB3_21.length; i++) {
+  sumaB3_21 += numerosB3_21[i];
+}
+let promedioB3_21 = sumaB3_21 / numerosB3_21.length;
+console.log("Promedio =", promedioB3_21);
+
+// Ejercicio 22
+let numerosB3_22 = [2, 5, 7, 8, 10];
+let imparesB3_22 = 0;
+for (let i = 0; i < numerosB3_22.length; i++) {
+  if (numerosB3_22[i] % 2 !== 0) imparesB3_22++;
+}
+console.log("Cantidad de impares =", imparesB3_22);
+
+// Ejercicio 23
+let edadesB3_23 = [15, 22, 18, 30, 12];
+let mayoresB3_23 = 0;
+for (let i = 0; i < edadesB3_23.length; i++) {
+  if (edadesB3_23[i] >= 18) mayoresB3_23++;
+}
+console.log("Mayores de edad =", mayoresB3_23);
+
+// Ejercicio 24
+let numerosB3_24 = [4, 8, 15, 23];
+let valorBuscadoB3_24 = 15;
+let encontradoB3_24 = false;
+for (let i = 0; i < numerosB3_24.length; i++) {
+  if (numerosB3_24[i] === valorBuscadoB3_24) {
+    encontradoB3_24 = true;
+    break;
+  }
+}
+console.log(encontradoB3_24 ? `El valor ${valorBuscadoB3_24} existe.` : "El valor no existe.");
+
+// Ejercicio 25
+let palabrasB3_25 = ["Me", "gusta", "programar"];
+let fraseB3_25 = palabrasB3_25.join(" ");
+console.log(fraseB3_25);
+
+// Ejercicio 26
+let numerosB3_26 = [2, 3, 4];
+let cubosB3_26 = [];
+for (let i = 0; i < numerosB3_26.length; i++) {
+  cubosB3_26.push(numerosB3_26[i] ** 3);
+}
+console.log(cubosB3_26);
+
+// Ejercicio 27
+let numerosB3_27 = [5];
+for (let i = 0; i < numerosB3_27.length; i++) {
+  console.log(`Tabla de ${numerosB3_27[i]}:`);
+  for (let j = 1; j <= 10; j++) {
+    console.log(`${numerosB3_27[i]} x ${j} = ${numerosB3_27[i] * j}`);
+  }
+}
+
+// Ejercicio 28
+let numeroB3_28 = 4;
+let factorialB3_28 = 1;
+for (let i = 1; i <= numeroB3_28; i++) {
+  factorialB3_28 *= i;
+}
+console.log("Factorial =", factorialB3_28);
+
+// Ejercicio 29
+let numerosB3_29 = [3, 8, 11, 14];
+let paresB3_29 = [];
+for (let i = 0; i < numerosB3_29.length; i++) {
+  if (numerosB3_29[i] % 2 === 0) paresB3_29.push(numerosB3_29[i]);
+}
+console.log("Números pares:", paresB3_29);
+
+// Ejercicio 30
+let arrA_B3_30 = [2, 4, 6];
+let arrB_B3_30 = [1, 3, 5];
+let arrC_B3_30 = [];
+for (let i = 0; i < arrA_B3_30.length; i++) {
+  arrC_B3_30.push(arrA_B3_30[i] + arrB_B3_30[i]);
+}
+console.log("C =", arrC_B3_30);
+
+// ==================== BLOQUE 4 ====================
+
+// Ejercicio 31
+let arrB4_31 = [5, 7, 9, 3, 6];
+let sumaB4_31 = 0;
+for (let i = 0; i < arrB4_31.length; i++) {
+  sumaB4_31 += arrB4_31[i];
+}
+let promedioB4_31 = sumaB4_31 / arrB4_31.length;
+console.log("El promedio es", promedioB4_31);
+
+// Ejercicio 32
+let arrB4_32 = [2, 5, 7, 8, 10];
+let imparesB4_32 = 0;
+for (let i = 0; i < arrB4_32.length; i++) {
+  if (arrB4_32[i] % 2 !== 0) imparesB4_32++;
+}
+console.log("Cantidad de impares:", imparesB4_32);
+
+// Ejercicio 33
+let arrB4_33 = [15, 22, 18, 30, 12];
+let mayoresB4_33 = 0;
+for (let i = 0; i < arrB4_33.length; i++) {
+  if (arrB4_33[i] >= 18) mayoresB4_33++;
+}
+console.log("Mayores de edad:", mayoresB4_33);
+
+// Ejercicio 34
+let arrB4_34 = [4, 8, 15, 23];
+let valorB4_34 = 15;
+let encontradoB4_34 = false;
+for (let i = 0; i < arrB4_34.length; i++) {
+  if (arrB4_34[i] === valorB4_34) {
+    encontradoB4_34 = true;
+    break;
+  }
+}
+console.log(encontradoB4_34 ? `El valor ${valorB4_34} sí existe en el arreglo.` : "El valor no existe en el arreglo.");
+
+// Ejercicio 35
+let arrB4_35 = ["Me", "gusta", "programar"];
+let textoB4_35 = arrB4_35.join(" ");
+console.log(textoB4_35);
+
+// Ejercicio 36
+let arrB4_36 = [2, 3, 4];
+let cubosB4_36 = [];
+for (let i = 0; i < arrB4_36.length; i++) {
+  cubosB4_36.push(arrB4_36[i] ** 3);
+}
+console.log(cubosB4_36);
+
+// Ejercicio 37
+let arrB4_37 = [3, 5];
+for (let i = 0; i < arrB4_37.length; i++) {
+  console.log(`Tabla de ${arrB4_37[i]}:`);
+  for (let j = 1; j <= 10; j++) {
+    console.log(`${arrB4_37[i]} x ${j} = ${arrB4_37[i] * j}`);
+  }
+}
+
+// Ejercicio 38
+let arrB4_38 = [4, 6];
+let factorialesB4_38 = [];
+for (let i = 0; i < arrB4_38.length; i++) {
+  let f = 1;
+  for (let k = 1; k <= arrB4_38[i]; k++) {
+    f *= k;
+  }
+  factorialesB4_38.push(f);
+}
+console.log(factorialesB4_38);
+
+// Ejercicio 39
+let arrB4_39 = [3, 8, 11, 14, 25];
+let paresB4_39 = [];
+for (let i = 0; i < arrB4_39.length; i++) {
+  if (arrB4_39[i] % 2 === 0) paresB4_39.push(arrB4_39[i]);
+}
+console.log(paresB4_39);
+
+// Ejercicio 40
+let arrB4_40_A = [2, 4, 6];
+let arrB4_40_B = [1, 3, 5];
+let arrB4_40_C = [];
+for (let i = 0; i < arrB4_40_A.length; i++) {
+  arrB4_40_C.push(arrB4_40_A[i] + arrB4_40_B[i]);
+}
+console.log(arrB4_40_C);
+
